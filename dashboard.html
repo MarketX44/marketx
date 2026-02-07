@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MarketX - Dashboard</title>
+    <style>
+        body { font-family: 'Segoe UI', sans-serif; background: #f0f2f5; margin: 0; padding: 0; }
+        .header { background: #001f3f; color: white; padding: 20px; text-align: center; border-radius: 0 0 20px 20px; }
+        .balance-card { background: white; margin: -30px 20px 20px 20px; padding: 25px; border-radius: 15px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); text-align: center; }
+        .balance-amount { font-size: 32px; font-weight: bold; color: #001f3f; margin: 10px 0; }
+        .stats-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; padding: 0 20px; }
+        .stat-box { background: white; padding: 20px; border-radius: 12px; text-align: center; box-shadow: 0 2px 8px rgba(0,0,0,0.05); }
+        .stat-label { font-size: 12px; color: #666; text-transform: uppercase; }
+        .stat-value { font-size: 18px; font-weight: bold; color: #007bff; margin-top: 5px; }
+        .nav-bar { position: fixed; bottom: 0; width: 100%; background: white; display: flex; justify-content: space-around; padding: 15px 0; border-top: 1px solid #ddd; }
+        .nav-item { font-size: 12px; color: #666; text-decoration: none; text-align: center; }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h2 style="margin: 0;">MarketX Agent</h2>
+        <p style="opacity: 0.8; font-size: 14px;">Welcome back, Aung Aung</p>
+    </div>
+
+    <div class="balance-card">
+        <div class="stat-label">Total Balance</div>
+        <div class="balance-amount">$4,500.00</div>
+        <button style="background: #007bff; color: white; border: none; padding: 10px 25px; border-radius: 20px; font-weight: bold;">Withdraw</button>
+    </div>
+
+    <div class="stats-grid">
+        <div class="stat-box">
+            <div class="stat-label">Today Earnings</div>
+            <div class="stat-value">+$85.00</div>
+        </div>
+        <div class="stat-box">
+            <div class="stat-label">Team Size</div>
+            <div class="stat-value">124 Members</div>
+        </div>
+        <div class="stat-box" style="grid-column: span 2;">
+            <div class="stat-label">Total Commission</div>
+            <div class="stat-value" style="color: #28a745;">$1,250.00</div>
+        </div>
+    </div>
+
+    <div class="nav-bar">
+        <div class="nav-item">🏠<br>Home</div>
+        <div class="nav-item">🛒<br>Market</div>
+        <div class="nav-item">💬<br>Chat</div>
+        <div class="nav-item">👤<br>Profile</div>
+    </div>
+</body>
+</html>
